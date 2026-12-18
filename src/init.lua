@@ -25,7 +25,7 @@ if gameKey and script.Games:FindFirstChild(gameKey) then
 else
     Library:Notify({
         Title = "Define Hub",
-        Content = "Игра не поддерживается или вы в лобби.",
+        Content = "Эта игра не поддерживается. Доступен только Blox Fruits.",
         Duration = 6,
     })
 end
@@ -44,7 +44,7 @@ Window:SelectTab(1)
 
 Library:Notify({
     Title = "Define Hub",
-    Content = "Скрипт успешно загружен!",
+    Content = "Спасибо за использование Define Hub!",
     Duration = 5,
 })
 

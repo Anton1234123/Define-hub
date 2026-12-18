@@ -26,7 +26,14 @@ local Config = {
 }
 
 -- 1. Clean up duplicate GUI
-local ParentContainer = (gethui and gethui()) or CoreGui:FindFirstChild("RobloxGui") or CoreGui
+local ParentContainer
+if type(gethui) == "function" then
+    local ok, hidden = pcall(gethui)
+    if ok and hidden then
+        ParentContainer = hidden
+    end
+end
+ParentContainer = ParentContainer or CoreGui:FindFirstChild("RobloxGui") or CoreGui
 local Existing = ParentContainer:FindFirstChild("DefineHubLoader")
 if Existing then
     Existing:Destroy()
@@ -245,8 +252,15 @@ task.spawn(function()
     local fn, compileErr = loadstring(result)
     if not fn then
         updateProgress(100, "Compilation error", 0.3, true)
+        StatusLabel.Position = UDim2.fromOffset(20, 50)
+        StatusLabel.Size = UDim2.new(1, -40, 0, 62)
+        StatusLabel.TextSize = 11
+        StatusLabel.TextWrapped = true
+        StatusLabel.TextYAlignment = Enum.TextYAlignment.Top
+        StatusLabel.Text = "Compilation error: " .. tostring(compileErr)
+        Track.Visible = false
         warn("[Define Hub Compilation Error]: " .. tostring(compileErr))
-        task.wait(4.0)
+        task.wait(10.0)
         setTransparency(1, 1)
         TweenService:Create(UIScale, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.In), {Scale = 0.94}):Play()
         task.wait(0.3)
@@ -254,15 +268,29 @@ task.spawn(function()
         return
     end
     
+    -- Launch Define Hub while the splash is still visible so runtime errors can be read
+    local runSuccess, runErr = pcall(fn)
+    if not runSuccess then
+        updateProgress(100, "Runtime error", 0.3, true)
+        StatusLabel.Position = UDim2.fromOffset(20, 50)
+        StatusLabel.Size = UDim2.new(1, -40, 0, 62)
+        StatusLabel.TextSize = 11
+        StatusLabel.TextWrapped = true
+        StatusLabel.TextYAlignment = Enum.TextYAlignment.Top
+        StatusLabel.Text = "Runtime error: " .. tostring(runErr)
+        Track.Visible = false
+        warn("[Define Hub Runtime Error]: " .. tostring(runErr))
+        task.wait(10.0)
+        setTransparency(1, 1)
+        TweenService:Create(UIScale, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.In), {Scale = 0.94}):Play()
+        task.wait(0.3)
+        ScreenGui:Destroy()
+        return
+    end
+
     -- Fade-out success exit
     setTransparency(1, 1)
     TweenService:Create(UIScale, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.In), {Scale = 0.94}):Play()
     task.wait(0.3)
     ScreenGui:Destroy()
-    
-    -- Launch Define Hub
-    local runSuccess, runErr = pcall(fn)
-    if not runSuccess then
-        warn("[Define Hub Runtime Error]: " .. tostring(runErr))
-    end
 end)

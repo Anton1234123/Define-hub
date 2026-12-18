@@ -16,10 +16,30 @@ local NotificationModule = require(Components.Notification)
 local New = Creator.New
 
 local ProtectGui = protectgui or (syn and syn.protect_gui) or function() end
+
+local function GetGuiParent()
+	if RunService:IsStudio() then
+		return LocalPlayer:WaitForChild("PlayerGui")
+	end
+	-- Prefer the executor's hidden UI container (gethui). In Real it returns RobloxGui,
+	-- while direct CoreGui parenting can fail in newer Roblox builds.
+	if type(gethui) == "function" then
+		local ok, hidden = pcall(gethui)
+		if ok and hidden then
+			return hidden
+		end
+	end
+	local ok, coreGui = pcall(game.GetService, game, "CoreGui")
+	if ok and coreGui then
+		return coreGui
+	end
+	return LocalPlayer:WaitForChild("PlayerGui")
+end
+
 local GUI = New("ScreenGui", {
-	Parent = RunService:IsStudio() and LocalPlayer.PlayerGui or game:GetService("CoreGui"),
+	Parent = GetGuiParent(),
 })
-ProtectGui(GUI)
+pcall(ProtectGui, GUI)
 NotificationModule:Init(GUI)
 
 local Library = {
