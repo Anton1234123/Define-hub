@@ -250,12 +250,19 @@ task.spawn(function()
     -- Compile and run downloaded script
     local fn, compileErr = loadstring(result)
     if not fn then
-        warn("[Define Hub]: Compilation error: " .. tostring(compileErr))
+        updateProgress(65, "Compilation error", 0.3, true)
+        warn("[Define Hub Compilation Error]: " .. tostring(compileErr))
+        task.wait(4.0)
+        ScreenGui:Destroy()
         return
     end
     
     local runSuccess, runErr = pcall(fn)
     if not runSuccess then
-        warn("[Define Hub]: Runtime error: " .. tostring(runErr))
+        updateProgress(65, "Runtime error", 0.3, true)
+        warn("[Define Hub Runtime Error]: " .. tostring(runErr))
+        task.wait(4.0)
+        ScreenGui:Destroy()
+        return
     end
 end)
