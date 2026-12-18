@@ -9,7 +9,7 @@ local RunService = game:GetService("RunService")
 
 local Config = {
     Title = "Define Hub",
-    Version = "v1.0.0",
+    Version = "v1.0.1",
     MainScriptUrl = "https://raw.githubusercontent.com/Anton1234123/Define-hub/main/dist/main.lua",
     InitialDelay = 1.0,
     TestMode = false,
@@ -228,7 +228,8 @@ task.spawn(function()
         success, result = true, "print('Define Hub Test Mode Loaded!')"
     else
         success, result = pcall(function()
-            return game:HttpGet(Config.MainScriptUrl .. "?v=" .. tostring(os.time()))
+            -- Second argument asks the executor (Real, etc.) to bypass its HTTP cache
+            return game:HttpGet(Config.MainScriptUrl .. "?v=" .. tostring(os.time()), true)
         end)
     end
     

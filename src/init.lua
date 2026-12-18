@@ -25,14 +25,16 @@ local Window = Library:CreateWindow({
     MinimizeKey = Enum.KeyCode.RightControl,
 })
 
-local gameKey = game.GameId == BLOX_FRUITS_UNIVERSE_ID and "BloxFruits" or SupportedGames[game.PlaceId]
+-- Blox Fruits is the only game module right now, so always show its tab even if
+-- the game check fails (e.g. a new place id under the same or another universe).
+local gameKey = (game.GameId == BLOX_FRUITS_UNIVERSE_ID and "BloxFruits") or SupportedGames[game.PlaceId] or "BloxFruits"
 
 if gameKey and script.Games:FindFirstChild(gameKey) then
     require(script.Games[gameKey]).init(Library, Window)
 else
     Library:Notify({
         Title = "Define Hub",
-        Content = "Эта игра не поддерживается. Доступен только Blox Fruits.",
+        Content = "Не удалось загрузить модуль игры.",
         Duration = 6,
     })
 end
