@@ -221,7 +221,7 @@ task.spawn(function()
         success, result = true, "print('Define Hub Test Mode Loaded!')"
     else
         success, result = pcall(function()
-            return game:HttpGet(Config.MainScriptUrl)
+            return game:HttpGet(Config.MainScriptUrl .. "?v=" .. tostring(os.time()))
         end)
     end
     
@@ -241,28 +241,28 @@ task.spawn(function()
     updateProgress(100, "Ready!", 0.35, false)
     task.wait(0.3)
     
+    -- Compile before closing the splash so errors stay visible
+    local fn, compileErr = loadstring(result)
+    if not fn then
+        updateProgress(100, "Compilation error", 0.3, true)
+        warn("[Define Hub Compilation Error]: " .. tostring(compileErr))
+        task.wait(4.0)
+        setTransparency(1, 1)
+        TweenService:Create(UIScale, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.In), {Scale = 0.94}):Play()
+        task.wait(0.3)
+        ScreenGui:Destroy()
+        return
+    end
+    
     -- Fade-out success exit
     setTransparency(1, 1)
     TweenService:Create(UIScale, TweenInfo.new(0.3, Enum.EasingStyle.Quint, Enum.EasingDirection.In), {Scale = 0.94}):Play()
     task.wait(0.3)
     ScreenGui:Destroy()
     
-    -- Compile and run downloaded script
-    local fn, compileErr = loadstring(result)
-    if not fn then
-        updateProgress(65, "Compilation error", 0.3, true)
-        warn("[Define Hub Compilation Error]: " .. tostring(compileErr))
-        task.wait(4.0)
-        ScreenGui:Destroy()
-        return
-    end
-    
+    -- Launch Define Hub
     local runSuccess, runErr = pcall(fn)
     if not runSuccess then
-        updateProgress(65, "Runtime error", 0.3, true)
         warn("[Define Hub Runtime Error]: " .. tostring(runErr))
-        task.wait(4.0)
-        ScreenGui:Destroy()
-        return
     end
 end)
