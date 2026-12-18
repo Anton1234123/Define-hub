@@ -16,84 +16,6 @@ local ObjectTree = {
         },
         {
             {
-                2,
-                "Folder",
-                {
-                    "Addons"
-                },
-                {
-                    {
-                        3,
-                        "ModuleScript",
-                        {
-                            "InterfaceManager"
-                        }
-                    },
-                    {
-                        4,
-                        "ModuleScript",
-                        {
-                            "SaveManager"
-                        }
-                    }
-                }
-            },
-            {
-                5,
-                "Folder",
-                {
-                    "Games"
-                },
-                {
-                    {
-                        6,
-                        "ModuleScript",
-                        {
-                            "BloxFruits"
-                        },
-                        {
-                            {
-                                7,
-                                "Folder",
-                                {
-                                    "Modules"
-                                },
-                                {
-                                    {
-                                        11,
-                                        "ModuleScript",
-                                        {
-                                            "Movement"
-                                        }
-                                    },
-                                    {
-                                        8,
-                                        "ModuleScript",
-                                        {
-                                            "AntiAFK"
-                                        }
-                                    },
-                                    {
-                                        9,
-                                        "ModuleScript",
-                                        {
-                                            "Character"
-                                        }
-                                    },
-                                    {
-                                        10,
-                                        "ModuleScript",
-                                        {
-                                            "Loop"
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            },
-            {
                 12,
                 "ModuleScript",
                 {
@@ -101,177 +23,82 @@ local ObjectTree = {
                 },
                 {
                     {
-                        40,
+                        18,
                         "Folder",
                         {
-                            "Packages"
+                            "Components"
                         },
                         {
                             {
-                                41,
+                                23,
                                 "ModuleScript",
                                 {
-                                    "Flipper"
-                                },
+                                    "Notification"
+                                }
+                            },
+                            {
+                                25,
+                                "ModuleScript",
                                 {
-                                    {
-                                        43,
-                                        "ModuleScript",
-                                        {
-                                            "BaseMotor.spec"
-                                        }
-                                    },
-                                    {
-                                        55,
-                                        "ModuleScript",
-                                        {
-                                            "Spring.spec"
-                                        }
-                                    },
-                                    {
-                                        48,
-                                        "ModuleScript",
-                                        {
-                                            "Linear"
-                                        }
-                                    },
-                                    {
-                                        51,
-                                        "ModuleScript",
-                                        {
-                                            "Signal.spec"
-                                        }
-                                    },
-                                    {
-                                        57,
-                                        "ModuleScript",
-                                        {
-                                            "isMotor.spec"
-                                        }
-                                    },
-                                    {
-                                        46,
-                                        "ModuleScript",
-                                        {
-                                            "Instant"
-                                        }
-                                    },
-                                    {
-                                        47,
-                                        "ModuleScript",
-                                        {
-                                            "Instant.spec"
-                                        }
-                                    },
-                                    {
-                                        42,
-                                        "ModuleScript",
-                                        {
-                                            "BaseMotor"
-                                        }
-                                    },
-                                    {
-                                        54,
-                                        "ModuleScript",
-                                        {
-                                            "Spring"
-                                        }
-                                    },
-                                    {
-                                        50,
-                                        "ModuleScript",
-                                        {
-                                            "Signal"
-                                        }
-                                    },
-                                    {
-                                        56,
-                                        "ModuleScript",
-                                        {
-                                            "isMotor"
-                                        }
-                                    },
-                                    {
-                                        53,
-                                        "ModuleScript",
-                                        {
-                                            "SingleMotor.spec"
-                                        }
-                                    },
-                                    {
-                                        49,
-                                        "ModuleScript",
-                                        {
-                                            "Linear.spec"
-                                        }
-                                    },
-                                    {
-                                        45,
-                                        "ModuleScript",
-                                        {
-                                            "GroupMotor.spec"
-                                        }
-                                    },
-                                    {
-                                        52,
-                                        "ModuleScript",
-                                        {
-                                            "SingleMotor"
-                                        }
-                                    },
-                                    {
-                                        44,
-                                        "ModuleScript",
-                                        {
-                                            "GroupMotor"
-                                        }
-                                    }
+                                    "Tab"
+                                }
+                            },
+                            {
+                                20,
+                                "ModuleScript",
+                                {
+                                    "Button"
+                                }
+                            },
+                            {
+                                24,
+                                "ModuleScript",
+                                {
+                                    "Section"
+                                }
+                            },
+                            {
+                                22,
+                                "ModuleScript",
+                                {
+                                    "Element"
+                                }
+                            },
+                            {
+                                28,
+                                "ModuleScript",
+                                {
+                                    "Window"
+                                }
+                            },
+                            {
+                                27,
+                                "ModuleScript",
+                                {
+                                    "TitleBar"
+                                }
+                            },
+                            {
+                                21,
+                                "ModuleScript",
+                                {
+                                    "Dialog"
+                                }
+                            },
+                            {
+                                19,
+                                "ModuleScript",
+                                {
+                                    "Assets"
+                                }
+                            },
+                            {
+                                26,
+                                "ModuleScript",
+                                {
+                                    "Textbox"
                                 }
                             }
-                        }
-                    },
-                    {
-                        13,
-                        "ModuleScript",
-                        {
-                            "Acrylic"
-                        },
-                        {
-                            {
-                                17,
-                                "ModuleScript",
-                                {
-                                    "Utils"
-                                }
-                            },
-                            {
-                                16,
-                                "ModuleScript",
-                                {
-                                    "CreateAcrylic"
-                                }
-                            },
-                            {
-                                14,
-                                "ModuleScript",
-                                {
-                                    "AcrylicBlur"
-                                }
-                            },
-                            {
-                                15,
-                                "ModuleScript",
-                                {
-                                    "AcrylicPaint"
-                                }
-                            }
-                        }
-                    },
-                    {
-                        29,
-                        "ModuleScript",
-                        {
-                            "Creator"
                         }
                     },
                     {
@@ -303,10 +130,10 @@ local ObjectTree = {
                                 }
                             },
                             {
-                                63,
+                                59,
                                 "ModuleScript",
                                 {
-                                    "Light"
+                                    "Amethyst"
                                 }
                             },
                             {
@@ -317,19 +144,12 @@ local ObjectTree = {
                                 }
                             },
                             {
-                                59,
+                                63,
                                 "ModuleScript",
                                 {
-                                    "Amethyst"
+                                    "Light"
                                 }
                             }
-                        }
-                    },
-                    {
-                        39,
-                        "ModuleScript",
-                        {
-                            "Icons"
                         }
                     },
                     {
@@ -340,6 +160,13 @@ local ObjectTree = {
                         },
                         {
                             {
+                                33,
+                                "ModuleScript",
+                                {
+                                    "Dropdown"
+                                }
+                            },
+                            {
                                 36,
                                 "ModuleScript",
                                 {
@@ -347,31 +174,10 @@ local ObjectTree = {
                                 }
                             },
                             {
-                                37,
-                                "ModuleScript",
-                                {
-                                    "Slider"
-                                }
-                            },
-                            {
-                                32,
-                                "ModuleScript",
-                                {
-                                    "Colorpicker"
-                                }
-                            },
-                            {
                                 38,
                                 "ModuleScript",
                                 {
                                     "Toggle"
-                                }
-                            },
-                            {
-                                35,
-                                "ModuleScript",
-                                {
-                                    "Keybind"
                                 }
                             },
                             {
@@ -389,89 +195,283 @@ local ObjectTree = {
                                 }
                             },
                             {
-                                33,
+                                37,
                                 "ModuleScript",
                                 {
-                                    "Dropdown"
+                                    "Slider"
+                                }
+                            },
+                            {
+                                35,
+                                "ModuleScript",
+                                {
+                                    "Keybind"
+                                }
+                            },
+                            {
+                                32,
+                                "ModuleScript",
+                                {
+                                    "Colorpicker"
                                 }
                             }
                         }
                     },
                     {
-                        18,
+                        29,
+                        "ModuleScript",
+                        {
+                            "Creator"
+                        }
+                    },
+                    {
+                        40,
                         "Folder",
                         {
-                            "Components"
+                            "Packages"
                         },
                         {
                             {
-                                20,
+                                41,
                                 "ModuleScript",
                                 {
-                                    "Button"
+                                    "Flipper"
+                                },
+                                {
+                                    {
+                                        55,
+                                        "ModuleScript",
+                                        {
+                                            "Spring.spec"
+                                        }
+                                    },
+                                    {
+                                        54,
+                                        "ModuleScript",
+                                        {
+                                            "Spring"
+                                        }
+                                    },
+                                    {
+                                        57,
+                                        "ModuleScript",
+                                        {
+                                            "isMotor.spec"
+                                        }
+                                    },
+                                    {
+                                        46,
+                                        "ModuleScript",
+                                        {
+                                            "Instant"
+                                        }
+                                    },
+                                    {
+                                        44,
+                                        "ModuleScript",
+                                        {
+                                            "GroupMotor"
+                                        }
+                                    },
+                                    {
+                                        53,
+                                        "ModuleScript",
+                                        {
+                                            "SingleMotor.spec"
+                                        }
+                                    },
+                                    {
+                                        42,
+                                        "ModuleScript",
+                                        {
+                                            "BaseMotor"
+                                        }
+                                    },
+                                    {
+                                        52,
+                                        "ModuleScript",
+                                        {
+                                            "SingleMotor"
+                                        }
+                                    },
+                                    {
+                                        51,
+                                        "ModuleScript",
+                                        {
+                                            "Signal.spec"
+                                        }
+                                    },
+                                    {
+                                        43,
+                                        "ModuleScript",
+                                        {
+                                            "BaseMotor.spec"
+                                        }
+                                    },
+                                    {
+                                        49,
+                                        "ModuleScript",
+                                        {
+                                            "Linear.spec"
+                                        }
+                                    },
+                                    {
+                                        50,
+                                        "ModuleScript",
+                                        {
+                                            "Signal"
+                                        }
+                                    },
+                                    {
+                                        48,
+                                        "ModuleScript",
+                                        {
+                                            "Linear"
+                                        }
+                                    },
+                                    {
+                                        56,
+                                        "ModuleScript",
+                                        {
+                                            "isMotor"
+                                        }
+                                    },
+                                    {
+                                        47,
+                                        "ModuleScript",
+                                        {
+                                            "Instant.spec"
+                                        }
+                                    },
+                                    {
+                                        45,
+                                        "ModuleScript",
+                                        {
+                                            "GroupMotor.spec"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        39,
+                        "ModuleScript",
+                        {
+                            "Icons"
+                        }
+                    },
+                    {
+                        13,
+                        "ModuleScript",
+                        {
+                            "Acrylic"
+                        },
+                        {
+                            {
+                                15,
+                                "ModuleScript",
+                                {
+                                    "AcrylicPaint"
                                 }
                             },
                             {
-                                24,
+                                16,
                                 "ModuleScript",
                                 {
-                                    "Section"
+                                    "CreateAcrylic"
                                 }
                             },
                             {
-                                28,
+                                17,
                                 "ModuleScript",
                                 {
-                                    "Window"
+                                    "Utils"
                                 }
                             },
                             {
-                                21,
+                                14,
                                 "ModuleScript",
                                 {
-                                    "Dialog"
+                                    "AcrylicBlur"
                                 }
-                            },
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                2,
+                "Folder",
+                {
+                    "Addons"
+                },
+                {
+                    {
+                        4,
+                        "ModuleScript",
+                        {
+                            "SaveManager"
+                        }
+                    },
+                    {
+                        3,
+                        "ModuleScript",
+                        {
+                            "InterfaceManager"
+                        }
+                    }
+                }
+            },
+            {
+                5,
+                "Folder",
+                {
+                    "Games"
+                },
+                {
+                    {
+                        6,
+                        "ModuleScript",
+                        {
+                            "BloxFruits"
+                        },
+                        {
                             {
-                                25,
-                                "ModuleScript",
+                                7,
+                                "Folder",
                                 {
-                                    "Tab"
-                                }
-                            },
-                            {
-                                26,
-                                "ModuleScript",
+                                    "Modules"
+                                },
                                 {
-                                    "Textbox"
-                                }
-                            },
-                            {
-                                19,
-                                "ModuleScript",
-                                {
-                                    "Assets"
-                                }
-                            },
-                            {
-                                23,
-                                "ModuleScript",
-                                {
-                                    "Notification"
-                                }
-                            },
-                            {
-                                22,
-                                "ModuleScript",
-                                {
-                                    "Element"
-                                }
-                            },
-                            {
-                                27,
-                                "ModuleScript",
-                                {
-                                    "TitleBar"
+                                    {
+                                        9,
+                                        "ModuleScript",
+                                        {
+                                            "Character"
+                                        }
+                                    },
+                                    {
+                                        8,
+                                        "ModuleScript",
+                                        {
+                                            "AntiAFK"
+                                        }
+                                    },
+                                    {
+                                        11,
+                                        "ModuleScript",
+                                        {
+                                            "Movement"
+                                        }
+                                    },
+                                    {
+                                        10,
+                                        "ModuleScript",
+                                        {
+                                            "Loop"
+                                        }
+                                    }
                                 }
                             }
                         }
@@ -488,10 +488,17 @@ local ClosureBindings = {
 local SaveManager = require(script.Addons.SaveManager)
 local InterfaceManager = require(script.Addons.InterfaceManager)
 
+local BLOX_FRUITS_UNIVERSE_ID = 994732206
+
 local SupportedGames = {
-    [2753919741] = "BloxFruits",
-    [444227218] = "BloxFruits",
-    [7449423635] = "BloxFruits",
+    [2753915549] = "BloxFruits", -- Sea 1 / main
+    [4442272183] = "BloxFruits", -- Sea 2 / old world
+    [7449423635] = "BloxFruits", -- Sea 3
+    [85211729168715] = "BloxFruits",
+    [79091703265657] = "BloxFruits",
+    [100117331123089] = "BloxFruits",
+    [113741252407134] = "BloxFruits",
+    [114279672983750] = "BloxFruits",
 }
 
 local Window = Library:CreateWindow({
@@ -504,7 +511,7 @@ local Window = Library:CreateWindow({
     MinimizeKey = Enum.KeyCode.RightControl,
 })
 
-local gameKey = SupportedGames[game.PlaceId]
+local gameKey = game.GameId == BLOX_FRUITS_UNIVERSE_ID and "BloxFruits" or SupportedGames[game.PlaceId]
 
 if gameKey and script.Games:FindFirstChild(gameKey) then
     require(script.Games[gameKey]).init(Library, Window)

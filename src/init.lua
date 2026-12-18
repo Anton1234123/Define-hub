@@ -2,10 +2,17 @@ local Library = require(script.Library)
 local SaveManager = require(script.Addons.SaveManager)
 local InterfaceManager = require(script.Addons.InterfaceManager)
 
+local BLOX_FRUITS_UNIVERSE_ID = 994732206
+
 local SupportedGames = {
-    [2753919741] = "BloxFruits",
-    [444227218] = "BloxFruits",
-    [7449423635] = "BloxFruits",
+    [2753915549] = "BloxFruits", -- Sea 1 / main
+    [4442272183] = "BloxFruits", -- Sea 2 / old world
+    [7449423635] = "BloxFruits", -- Sea 3
+    [85211729168715] = "BloxFruits",
+    [79091703265657] = "BloxFruits",
+    [100117331123089] = "BloxFruits",
+    [113741252407134] = "BloxFruits",
+    [114279672983750] = "BloxFruits",
 }
 
 local Window = Library:CreateWindow({
@@ -18,7 +25,7 @@ local Window = Library:CreateWindow({
     MinimizeKey = Enum.KeyCode.RightControl,
 })
 
-local gameKey = SupportedGames[game.PlaceId]
+local gameKey = game.GameId == BLOX_FRUITS_UNIVERSE_ID and "BloxFruits" or SupportedGames[game.PlaceId]
 
 if gameKey and script.Games:FindFirstChild(gameKey) then
     require(script.Games[gameKey]).init(Library, Window)
