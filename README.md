@@ -31,13 +31,13 @@
 
 ## 🚀 Quick Start
 
-Run the latest release directly via `loadstring`:
+Run the Define Hub loader directly via `loadstring`:
 
 ```lua
-loadstring(game:HttpGet("https://githubusercontent.com"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Anton1234123/Define-hub/main/loader.lua"))()
 ```
 
-*(Alternatively, clone the repository and test individual modules directly inside **Roblox Studio**).*
+The loader displays the splash screen, fetches the current Define Hub build, and starts it automatically.
 
 ## 📁 Project Structure
 
