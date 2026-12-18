@@ -1,5 +1,6 @@
 local Movement = require(script.Modules.Movement)
 local AntiAFK = require(script.Modules.AntiAFK)
+local FastAttack = require(script.Modules.FastAttack)
 
 local BloxFruits = {}
 
@@ -80,7 +81,7 @@ function BloxFruits.init(Library, Window)
 
     MovementSection:AddToggle("FlyToggle", {
         Title = "Fly",
-        Description = "WASD to move, Space up, LeftCtrl down.",
+        Description = "Fly GUI V3 style fly: WASD camera-relative, Space up, LeftCtrl down.",
         Default = false,
         Callback = function(Value)
             Movement.SetFlyEnabled(Value)
@@ -105,6 +106,50 @@ function BloxFruits.init(Library, Window)
         Default = false,
         Callback = function(Value)
             Movement.SetNoclipEnabled(Value)
+        end,
+    })
+
+    local CombatSection = Tab:AddSection("Combat")
+
+    CombatSection:AddToggle("FastAttackToggle", {
+        Title = "Fast Attack",
+        Description = "Resets attack cooldown and automatically attacks (Quantum Onyx style).",
+        Default = false,
+        Callback = function(Value)
+            FastAttack.SetEnabled(Value)
+        end,
+    })
+
+    CombatSection:AddSlider("FastAttackDelay", {
+        Title = "Fast Attack Delay",
+        Description = "Delay between attacks. Lower is faster, but too low may kick you.",
+        Default = 0.4,
+        Min = 0.05,
+        Max = 1.5,
+        Rounding = 2,
+        Callback = function(Value)
+            FastAttack.SetDelay(Value)
+        end,
+    })
+
+    CombatSection:AddSlider("FastAttackRange", {
+        Title = "Attack Range",
+        Description = "Hitbox range used while Fast Attack is enabled.",
+        Default = 60,
+        Min = 30,
+        Max = 200,
+        Rounding = 0,
+        Callback = function(Value)
+            FastAttack.SetRange(Value)
+        end,
+    })
+
+    CombatSection:AddToggle("FastAttackRemoveAnim", {
+        Title = "Remove Attack Animation",
+        Description = "Hides basic attack animations while Fast Attack is active.",
+        Default = false,
+        Callback = function(Value)
+            FastAttack.SetRemoveAnimation(Value)
         end,
     })
 

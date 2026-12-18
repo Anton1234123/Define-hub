@@ -16,6 +16,391 @@ local ObjectTree = {
         },
         {
             {
+                13,
+                "ModuleScript",
+                {
+                    "Library"
+                },
+                {
+                    {
+                        30,
+                        "ModuleScript",
+                        {
+                            "Creator"
+                        }
+                    },
+                    {
+                        14,
+                        "ModuleScript",
+                        {
+                            "Acrylic"
+                        },
+                        {
+                            {
+                                18,
+                                "ModuleScript",
+                                {
+                                    "Utils"
+                                }
+                            },
+                            {
+                                17,
+                                "ModuleScript",
+                                {
+                                    "CreateAcrylic"
+                                }
+                            },
+                            {
+                                16,
+                                "ModuleScript",
+                                {
+                                    "AcrylicPaint"
+                                }
+                            },
+                            {
+                                15,
+                                "ModuleScript",
+                                {
+                                    "AcrylicBlur"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        59,
+                        "ModuleScript",
+                        {
+                            "Themes"
+                        },
+                        {
+                            {
+                                64,
+                                "ModuleScript",
+                                {
+                                    "Light"
+                                }
+                            },
+                            {
+                                60,
+                                "ModuleScript",
+                                {
+                                    "Amethyst"
+                                }
+                            },
+                            {
+                                61,
+                                "ModuleScript",
+                                {
+                                    "Aqua"
+                                }
+                            },
+                            {
+                                65,
+                                "ModuleScript",
+                                {
+                                    "Rose"
+                                }
+                            },
+                            {
+                                63,
+                                "ModuleScript",
+                                {
+                                    "Darker"
+                                }
+                            },
+                            {
+                                62,
+                                "ModuleScript",
+                                {
+                                    "Dark"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        19,
+                        "Folder",
+                        {
+                            "Components"
+                        },
+                        {
+                            {
+                                24,
+                                "ModuleScript",
+                                {
+                                    "Notification"
+                                }
+                            },
+                            {
+                                23,
+                                "ModuleScript",
+                                {
+                                    "Element"
+                                }
+                            },
+                            {
+                                26,
+                                "ModuleScript",
+                                {
+                                    "Tab"
+                                }
+                            },
+                            {
+                                29,
+                                "ModuleScript",
+                                {
+                                    "Window"
+                                }
+                            },
+                            {
+                                20,
+                                "ModuleScript",
+                                {
+                                    "Assets"
+                                }
+                            },
+                            {
+                                28,
+                                "ModuleScript",
+                                {
+                                    "TitleBar"
+                                }
+                            },
+                            {
+                                27,
+                                "ModuleScript",
+                                {
+                                    "Textbox"
+                                }
+                            },
+                            {
+                                25,
+                                "ModuleScript",
+                                {
+                                    "Section"
+                                }
+                            },
+                            {
+                                21,
+                                "ModuleScript",
+                                {
+                                    "Button"
+                                }
+                            },
+                            {
+                                22,
+                                "ModuleScript",
+                                {
+                                    "Dialog"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        31,
+                        "ModuleScript",
+                        {
+                            "Elements"
+                        },
+                        {
+                            {
+                                39,
+                                "ModuleScript",
+                                {
+                                    "Toggle"
+                                }
+                            },
+                            {
+                                34,
+                                "ModuleScript",
+                                {
+                                    "Dropdown"
+                                }
+                            },
+                            {
+                                37,
+                                "ModuleScript",
+                                {
+                                    "Paragraph"
+                                }
+                            },
+                            {
+                                32,
+                                "ModuleScript",
+                                {
+                                    "Button"
+                                }
+                            },
+                            {
+                                38,
+                                "ModuleScript",
+                                {
+                                    "Slider"
+                                }
+                            },
+                            {
+                                33,
+                                "ModuleScript",
+                                {
+                                    "Colorpicker"
+                                }
+                            },
+                            {
+                                35,
+                                "ModuleScript",
+                                {
+                                    "Input"
+                                }
+                            },
+                            {
+                                36,
+                                "ModuleScript",
+                                {
+                                    "Keybind"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        40,
+                        "ModuleScript",
+                        {
+                            "Icons"
+                        }
+                    },
+                    {
+                        41,
+                        "Folder",
+                        {
+                            "Packages"
+                        },
+                        {
+                            {
+                                42,
+                                "ModuleScript",
+                                {
+                                    "Flipper"
+                                },
+                                {
+                                    {
+                                        52,
+                                        "ModuleScript",
+                                        {
+                                            "Signal.spec"
+                                        }
+                                    },
+                                    {
+                                        53,
+                                        "ModuleScript",
+                                        {
+                                            "SingleMotor"
+                                        }
+                                    },
+                                    {
+                                        58,
+                                        "ModuleScript",
+                                        {
+                                            "isMotor.spec"
+                                        }
+                                    },
+                                    {
+                                        57,
+                                        "ModuleScript",
+                                        {
+                                            "isMotor"
+                                        }
+                                    },
+                                    {
+                                        49,
+                                        "ModuleScript",
+                                        {
+                                            "Linear"
+                                        }
+                                    },
+                                    {
+                                        51,
+                                        "ModuleScript",
+                                        {
+                                            "Signal"
+                                        }
+                                    },
+                                    {
+                                        56,
+                                        "ModuleScript",
+                                        {
+                                            "Spring.spec"
+                                        }
+                                    },
+                                    {
+                                        44,
+                                        "ModuleScript",
+                                        {
+                                            "BaseMotor.spec"
+                                        }
+                                    },
+                                    {
+                                        45,
+                                        "ModuleScript",
+                                        {
+                                            "GroupMotor"
+                                        }
+                                    },
+                                    {
+                                        46,
+                                        "ModuleScript",
+                                        {
+                                            "GroupMotor.spec"
+                                        }
+                                    },
+                                    {
+                                        55,
+                                        "ModuleScript",
+                                        {
+                                            "Spring"
+                                        }
+                                    },
+                                    {
+                                        50,
+                                        "ModuleScript",
+                                        {
+                                            "Linear.spec"
+                                        }
+                                    },
+                                    {
+                                        54,
+                                        "ModuleScript",
+                                        {
+                                            "SingleMotor.spec"
+                                        }
+                                    },
+                                    {
+                                        43,
+                                        "ModuleScript",
+                                        {
+                                            "BaseMotor"
+                                        }
+                                    },
+                                    {
+                                        48,
+                                        "ModuleScript",
+                                        {
+                                            "Instant.spec"
+                                        }
+                                    },
+                                    {
+                                        47,
+                                        "ModuleScript",
+                                        {
+                                            "Instant"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            {
                 2,
                 "Folder",
                 {
@@ -23,17 +408,17 @@ local ObjectTree = {
                 },
                 {
                     {
-                        4,
-                        "ModuleScript",
-                        {
-                            "SaveManager"
-                        }
-                    },
-                    {
                         3,
                         "ModuleScript",
                         {
                             "InterfaceManager"
+                        }
+                    },
+                    {
+                        4,
+                        "ModuleScript",
+                        {
+                            "SaveManager"
                         }
                     }
                 }
@@ -60,6 +445,13 @@ local ObjectTree = {
                                 },
                                 {
                                     {
+                                        11,
+                                        "ModuleScript",
+                                        {
+                                            "Loop"
+                                        }
+                                    },
+                                    {
                                         9,
                                         "ModuleScript",
                                         {
@@ -70,11 +462,11 @@ local ObjectTree = {
                                         10,
                                         "ModuleScript",
                                         {
-                                            "Loop"
+                                            "FastAttack"
                                         }
                                     },
                                     {
-                                        11,
+                                        12,
                                         "ModuleScript",
                                         {
                                             "Movement"
@@ -89,391 +481,6 @@ local ObjectTree = {
                                     }
                                 }
                             }
-                        }
-                    }
-                }
-            },
-            {
-                12,
-                "ModuleScript",
-                {
-                    "Library"
-                },
-                {
-                    {
-                        58,
-                        "ModuleScript",
-                        {
-                            "Themes"
-                        },
-                        {
-                            {
-                                59,
-                                "ModuleScript",
-                                {
-                                    "Amethyst"
-                                }
-                            },
-                            {
-                                60,
-                                "ModuleScript",
-                                {
-                                    "Aqua"
-                                }
-                            },
-                            {
-                                64,
-                                "ModuleScript",
-                                {
-                                    "Rose"
-                                }
-                            },
-                            {
-                                62,
-                                "ModuleScript",
-                                {
-                                    "Darker"
-                                }
-                            },
-                            {
-                                63,
-                                "ModuleScript",
-                                {
-                                    "Light"
-                                }
-                            },
-                            {
-                                61,
-                                "ModuleScript",
-                                {
-                                    "Dark"
-                                }
-                            }
-                        }
-                    },
-                    {
-                        40,
-                        "Folder",
-                        {
-                            "Packages"
-                        },
-                        {
-                            {
-                                41,
-                                "ModuleScript",
-                                {
-                                    "Flipper"
-                                },
-                                {
-                                    {
-                                        56,
-                                        "ModuleScript",
-                                        {
-                                            "isMotor"
-                                        }
-                                    },
-                                    {
-                                        57,
-                                        "ModuleScript",
-                                        {
-                                            "isMotor.spec"
-                                        }
-                                    },
-                                    {
-                                        55,
-                                        "ModuleScript",
-                                        {
-                                            "Spring.spec"
-                                        }
-                                    },
-                                    {
-                                        52,
-                                        "ModuleScript",
-                                        {
-                                            "SingleMotor"
-                                        }
-                                    },
-                                    {
-                                        54,
-                                        "ModuleScript",
-                                        {
-                                            "Spring"
-                                        }
-                                    },
-                                    {
-                                        51,
-                                        "ModuleScript",
-                                        {
-                                            "Signal.spec"
-                                        }
-                                    },
-                                    {
-                                        45,
-                                        "ModuleScript",
-                                        {
-                                            "GroupMotor.spec"
-                                        }
-                                    },
-                                    {
-                                        53,
-                                        "ModuleScript",
-                                        {
-                                            "SingleMotor.spec"
-                                        }
-                                    },
-                                    {
-                                        49,
-                                        "ModuleScript",
-                                        {
-                                            "Linear.spec"
-                                        }
-                                    },
-                                    {
-                                        46,
-                                        "ModuleScript",
-                                        {
-                                            "Instant"
-                                        }
-                                    },
-                                    {
-                                        50,
-                                        "ModuleScript",
-                                        {
-                                            "Signal"
-                                        }
-                                    },
-                                    {
-                                        43,
-                                        "ModuleScript",
-                                        {
-                                            "BaseMotor.spec"
-                                        }
-                                    },
-                                    {
-                                        44,
-                                        "ModuleScript",
-                                        {
-                                            "GroupMotor"
-                                        }
-                                    },
-                                    {
-                                        47,
-                                        "ModuleScript",
-                                        {
-                                            "Instant.spec"
-                                        }
-                                    },
-                                    {
-                                        48,
-                                        "ModuleScript",
-                                        {
-                                            "Linear"
-                                        }
-                                    },
-                                    {
-                                        42,
-                                        "ModuleScript",
-                                        {
-                                            "BaseMotor"
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    },
-                    {
-                        30,
-                        "ModuleScript",
-                        {
-                            "Elements"
-                        },
-                        {
-                            {
-                                32,
-                                "ModuleScript",
-                                {
-                                    "Colorpicker"
-                                }
-                            },
-                            {
-                                35,
-                                "ModuleScript",
-                                {
-                                    "Keybind"
-                                }
-                            },
-                            {
-                                34,
-                                "ModuleScript",
-                                {
-                                    "Input"
-                                }
-                            },
-                            {
-                                38,
-                                "ModuleScript",
-                                {
-                                    "Toggle"
-                                }
-                            },
-                            {
-                                31,
-                                "ModuleScript",
-                                {
-                                    "Button"
-                                }
-                            },
-                            {
-                                36,
-                                "ModuleScript",
-                                {
-                                    "Paragraph"
-                                }
-                            },
-                            {
-                                37,
-                                "ModuleScript",
-                                {
-                                    "Slider"
-                                }
-                            },
-                            {
-                                33,
-                                "ModuleScript",
-                                {
-                                    "Dropdown"
-                                }
-                            }
-                        }
-                    },
-                    {
-                        29,
-                        "ModuleScript",
-                        {
-                            "Creator"
-                        }
-                    },
-                    {
-                        13,
-                        "ModuleScript",
-                        {
-                            "Acrylic"
-                        },
-                        {
-                            {
-                                15,
-                                "ModuleScript",
-                                {
-                                    "AcrylicPaint"
-                                }
-                            },
-                            {
-                                16,
-                                "ModuleScript",
-                                {
-                                    "CreateAcrylic"
-                                }
-                            },
-                            {
-                                14,
-                                "ModuleScript",
-                                {
-                                    "AcrylicBlur"
-                                }
-                            },
-                            {
-                                17,
-                                "ModuleScript",
-                                {
-                                    "Utils"
-                                }
-                            }
-                        }
-                    },
-                    {
-                        18,
-                        "Folder",
-                        {
-                            "Components"
-                        },
-                        {
-                            {
-                                21,
-                                "ModuleScript",
-                                {
-                                    "Dialog"
-                                }
-                            },
-                            {
-                                22,
-                                "ModuleScript",
-                                {
-                                    "Element"
-                                }
-                            },
-                            {
-                                23,
-                                "ModuleScript",
-                                {
-                                    "Notification"
-                                }
-                            },
-                            {
-                                27,
-                                "ModuleScript",
-                                {
-                                    "TitleBar"
-                                }
-                            },
-                            {
-                                24,
-                                "ModuleScript",
-                                {
-                                    "Section"
-                                }
-                            },
-                            {
-                                28,
-                                "ModuleScript",
-                                {
-                                    "Window"
-                                }
-                            },
-                            {
-                                26,
-                                "ModuleScript",
-                                {
-                                    "Textbox"
-                                }
-                            },
-                            {
-                                25,
-                                "ModuleScript",
-                                {
-                                    "Tab"
-                                }
-                            },
-                            {
-                                19,
-                                "ModuleScript",
-                                {
-                                    "Assets"
-                                }
-                            },
-                            {
-                                20,
-                                "ModuleScript",
-                                {
-                                    "Button"
-                                }
-                            }
-                        }
-                    },
-                    {
-                        39,
-                        "ModuleScript",
-                        {
-                            "Icons"
                         }
                     }
                 }
@@ -980,6 +987,7 @@ end
 return SaveManager end,
     [6] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(6)local Movement = require(script.Modules.Movement)
 local AntiAFK = require(script.Modules.AntiAFK)
+local FastAttack = require(script.Modules.FastAttack)
 
 local BloxFruits = {}
 
@@ -1060,7 +1068,7 @@ function BloxFruits.init(Library, Window)
 
     MovementSection:AddToggle("FlyToggle", {
         Title = "Fly",
-        Description = "WASD to move, Space up, LeftCtrl down.",
+        Description = "Fly GUI V3 style fly: WASD camera-relative, Space up, LeftCtrl down.",
         Default = false,
         Callback = function(Value)
             Movement.SetFlyEnabled(Value)
@@ -1085,6 +1093,50 @@ function BloxFruits.init(Library, Window)
         Default = false,
         Callback = function(Value)
             Movement.SetNoclipEnabled(Value)
+        end,
+    })
+
+    local CombatSection = Tab:AddSection("Combat")
+
+    CombatSection:AddToggle("FastAttackToggle", {
+        Title = "Fast Attack",
+        Description = "Resets attack cooldown and automatically attacks (Quantum Onyx style).",
+        Default = false,
+        Callback = function(Value)
+            FastAttack.SetEnabled(Value)
+        end,
+    })
+
+    CombatSection:AddSlider("FastAttackDelay", {
+        Title = "Fast Attack Delay",
+        Description = "Delay between attacks. Lower is faster, but too low may kick you.",
+        Default = 0.4,
+        Min = 0.05,
+        Max = 1.5,
+        Rounding = 2,
+        Callback = function(Value)
+            FastAttack.SetDelay(Value)
+        end,
+    })
+
+    CombatSection:AddSlider("FastAttackRange", {
+        Title = "Attack Range",
+        Description = "Hitbox range used while Fast Attack is enabled.",
+        Default = 60,
+        Min = 30,
+        Max = 200,
+        Rounding = 0,
+        Callback = function(Value)
+            FastAttack.SetRange(Value)
+        end,
+    })
+
+    CombatSection:AddToggle("FastAttackRemoveAnim", {
+        Title = "Remove Attack Animation",
+        Description = "Hides basic attack animations while Fast Attack is active.",
+        Default = false,
+        Callback = function(Value)
+            FastAttack.SetRemoveAnimation(Value)
         end,
     })
 
@@ -1192,7 +1244,463 @@ end
 
 return Character
  end,
-    [10] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(10)local Loop = {}
+    [10] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(10)local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+
+local LocalPlayer = Players.LocalPlayer
+local Character = require(script.Parent.Character)
+
+local FastAttack = {
+    Enabled = false,
+    Delay = 0.4,
+    Range = 60,
+    RemoveAnimation = false,
+}
+
+local DEFAULT_HITBOX = 55
+local DEFAULT_INCREMENT = 4
+
+local virtualUser = nil
+pcall(function()
+    virtualUser = game:GetService("VirtualUser")
+end)
+
+local connection = nil
+local frameworkCache = nil
+local frameworkMissingSince = nil
+local lastDiscovery = -1
+local lastAttack = 0
+
+-- Helpers for executor / Luau upvalue APIs
+
+local function getUpvalues(fn)
+    if type(fn) ~= "function" then
+        return nil
+    end
+
+    local getter = (debug and debug.getupvalues) or getupvalues
+    if type(getter) == "function" then
+        local ok, values = pcall(getter, fn)
+        if ok and type(values) == "table" then
+            return values
+        end
+    end
+
+    local getUpvalue = debug and debug.getupvalue
+    if type(getUpvalue) == "function" then
+        local values = {}
+        for index = 1, 256 do
+            local ok, name, value = pcall(getUpvalue, fn, index)
+            if not ok or name == nil then
+                break
+            end
+            values[index] = value
+        end
+        if next(values) ~= nil then
+            return values
+        end
+    end
+
+    return nil
+end
+
+local function isControllerLike(value)
+    if type(value) ~= "table" then
+        return false
+    end
+    local okAttack, attack = pcall(function()
+        return value.attack
+    end)
+    if okAttack and type(attack) == "function" then
+        return true
+    end
+    local okEquipped, equipped = pcall(function()
+        return value.equipped
+    end)
+    if okEquipped and type(equipped) == "boolean" then
+        return true
+    end
+    local okCooldown, cooldown = pcall(function()
+        return value.timeToNextAttack
+    end)
+    return okCooldown and type(cooldown) == "number"
+end
+
+local function inspectTable(value)
+    if type(value) ~= "table" then
+        return nil, nil
+    end
+    if isControllerLike(value) then
+        return nil, value
+    end
+    local ok, activeController = pcall(function()
+        return value.activeController
+    end)
+    if ok and isControllerLike(activeController) then
+        return value, activeController
+    end
+    local okGet, getter = pcall(function()
+        return value.getActiveController
+    end)
+    if okGet and type(getter) == "function" then
+        local okCall, controller = pcall(getter, value)
+        if okCall and isControllerLike(controller) then
+            return value, controller
+        end
+    end
+    return nil, nil
+end
+
+local function looksLikeFramework(value)
+    if type(value) ~= "table" then
+        return false
+    end
+    local keys = {
+        "activeController",
+        "controllers",
+        "currentController",
+        "getController",
+        "getActiveController",
+        "createController",
+    }
+    for _, key in ipairs(keys) do
+        local ok, field = pcall(rawget, value, key)
+        if ok and field ~= nil then
+            return true
+        end
+    end
+    return false
+end
+
+local function analyzeUpvalues(upvalues)
+    if type(upvalues) ~= "table" then
+        return nil, nil
+    end
+
+    for _, value in pairs(upvalues) do
+        local frameworkTable, controller = inspectTable(value)
+        if frameworkTable then
+            return frameworkTable, controller
+        end
+        if controller then
+            return nil, controller
+        end
+    end
+
+    -- CombatFramework stores its controller table in upvalue #2.
+    local second = upvalues[2] or upvalues["2"]
+    if type(second) == "table" then
+        return second, nil
+    end
+
+    for _, value in pairs(upvalues) do
+        if looksLikeFramework(value) then
+            return value, nil
+        end
+    end
+
+    return nil, nil
+end
+
+local function analyzeModuleResult(result)
+    if type(result) == "function" then
+        local upvalues = getUpvalues(result)
+        if upvalues then
+            return analyzeUpvalues(upvalues)
+        end
+        return nil, nil
+    end
+    if type(result) == "table" then
+        local frameworkTable, controller = inspectTable(result)
+        if frameworkTable or controller then
+            return frameworkTable, controller
+        end
+        for _, value in pairs(result) do
+            local nestedFramework, nestedController = inspectTable(value)
+            if nestedFramework then
+                return nestedFramework, nestedController
+            end
+            if nestedController then
+                return nil, nestedController
+            end
+        end
+        if looksLikeFramework(result) then
+            return result, nil
+        end
+    end
+    return nil, nil
+end
+
+local function scanRegistry(moduleScript)
+    if type(getreg) ~= "function" or type(getfenv) ~= "function" then
+        return nil, nil
+    end
+    local okRegistry, registry = pcall(getreg)
+    if not okRegistry or type(registry) ~= "table" then
+        return nil, nil
+    end
+
+    local scanned = 0
+    for _, value in pairs(registry) do
+        if type(value) == "function" and scanned < 8000 then
+            scanned += 1
+            local okEnv, env = pcall(getfenv, value)
+            if okEnv and type(env) == "table" and env.script == moduleScript then
+                local upvalues = getUpvalues(value)
+                if upvalues then
+                    local frameworkTable, controller = analyzeUpvalues(upvalues)
+                    if frameworkTable or controller then
+                        return frameworkTable, controller
+                    end
+                end
+            end
+        end
+    end
+    return nil, nil
+end
+
+local function discoverFramework()
+    local playerScripts = LocalPlayer:FindFirstChild("PlayerScripts")
+    local moduleScript = playerScripts and playerScripts:FindFirstChild("CombatFramework")
+    if not moduleScript then
+        return nil, nil
+    end
+
+    local okRequire, result = pcall(require, moduleScript)
+    if okRequire then
+        local frameworkTable, controller = analyzeModuleResult(result)
+        if frameworkTable or controller then
+            return frameworkTable, controller
+        end
+    end
+
+    return scanRegistry(moduleScript)
+end
+
+local function readActiveController(frameworkTable)
+    if type(frameworkTable) ~= "table" then
+        return nil
+    end
+    local ok, controller = pcall(function()
+        return frameworkTable.activeController
+    end)
+    if ok and isControllerLike(controller) then
+        return controller
+    end
+    local getter = rawget(frameworkTable, "getActiveController") or rawget(frameworkTable, "getController")
+    if type(getter) == "function" then
+        local okCall, result = pcall(getter, frameworkTable)
+        if okCall and isControllerLike(result) then
+            return result
+        end
+    end
+    return nil
+end
+
+local function getActiveController()
+    if frameworkCache then
+        local controller = readActiveController(frameworkCache)
+        if controller then
+            frameworkMissingSince = nil
+            return controller
+        end
+        local now = os.clock()
+        if not frameworkMissingSince then
+            frameworkMissingSince = now
+        elseif now - frameworkMissingSince > 2 then
+            frameworkCache = nil
+            frameworkMissingSince = nil
+        end
+    end
+
+    local now = os.clock()
+    if now - lastDiscovery >= 0.5 then
+        lastDiscovery = now
+        local frameworkTable, controller = discoverFramework()
+        if frameworkTable then
+            frameworkCache = frameworkTable
+            frameworkMissingSince = nil
+        end
+        if controller then
+            return controller
+        end
+        if frameworkTable then
+            controller = readActiveController(frameworkTable)
+            if controller then
+                return controller
+            end
+        end
+    end
+
+    return nil
+end
+
+-- Attack logic
+
+local function setField(controller, key, value)
+    pcall(function()
+        controller[key] = value
+    end)
+end
+
+local function resetController(controller)
+    setField(controller, "timeToNextAttack", 0)
+    setField(controller, "timeToNextBlock", 0)
+    setField(controller, "attacking", false)
+    setField(controller, "blocking", false)
+    setField(controller, "focusStart", 0)
+    setField(controller, "currentAttackTrack", 0)
+    setField(controller, "increment", DEFAULT_INCREMENT)
+    setField(controller, "hitboxMagnitude", tonumber(FastAttack.Range) or 60)
+
+    local humanoid = rawget(controller, "humanoid")
+    if humanoid then
+        pcall(function()
+            humanoid.AutoRotate = true
+        end)
+    end
+end
+
+local function clearBasicAnimations(controller)
+    pcall(function()
+        local animator = rawget(controller, "animator")
+        local anims = animator and animator.anims
+        local basic = anims and anims.basic
+        if type(basic) ~= "table" then
+            return
+        end
+        for _, track in pairs(basic) do
+            pcall(function()
+                track:Stop(0)
+            end)
+        end
+    end)
+end
+
+local function isEquipped(controller)
+    local ok, equipped = pcall(function()
+        return controller.equipped
+    end)
+    if not ok then
+        return false
+    end
+    return equipped ~= false
+end
+
+local function callControllerAttack(controller)
+    local okGet, attack = pcall(function()
+        return controller.attack
+    end)
+    if not okGet or type(attack) ~= "function" then
+        return false
+    end
+    local ok = pcall(attack, controller)
+    return ok
+end
+
+local function clickAttack()
+    if not virtualUser then
+        return false
+    end
+    local ok = pcall(function()
+        virtualUser:CaptureController()
+        virtualUser:ClickButton1(Vector2.new(0, 0))
+    end)
+    return ok
+end
+
+local function onRenderStepped()
+    if not FastAttack.Enabled then
+        return
+    end
+    if not Character.IsAlive() then
+        return
+    end
+
+    local controller = getActiveController()
+    if not controller then
+        return
+    end
+
+    resetController(controller)
+
+    if FastAttack.RemoveAnimation then
+        clearBasicAnimations(controller)
+    end
+
+    local now = os.clock()
+    local delay = math.max(tonumber(FastAttack.Delay) or 0.4, 0.01)
+    if now - lastAttack < delay then
+        return
+    end
+    if not isEquipped(controller) then
+        return
+    end
+
+    if callControllerAttack(controller) then
+        lastAttack = now
+        if FastAttack.RemoveAnimation then
+            clearBasicAnimations(controller)
+        end
+    elseif clickAttack() then
+        lastAttack = now
+    end
+end
+
+local function restoreControllerRange()
+    if frameworkCache then
+        local controller = readActiveController(frameworkCache)
+        if controller then
+            setField(controller, "hitboxMagnitude", DEFAULT_HITBOX)
+        end
+    end
+end
+
+function FastAttack.SetEnabled(enabled)
+    enabled = enabled == true
+    local wasEnabled = FastAttack.Enabled
+    FastAttack.Enabled = enabled
+
+    if enabled then
+        lastAttack = 0
+        lastDiscovery = -1
+        frameworkMissingSince = nil
+        if not connection then
+            connection = RunService.RenderStepped:Connect(onRenderStepped)
+        end
+        onRenderStepped()
+    else
+        if connection then
+            connection:Disconnect()
+            connection = nil
+        end
+        if wasEnabled then
+            restoreControllerRange()
+        end
+    end
+end
+
+function FastAttack.SetDelay(value)
+    FastAttack.Delay = math.clamp(tonumber(value) or FastAttack.Delay, 0.01, 5)
+end
+
+function FastAttack.SetRange(value)
+    FastAttack.Range = math.clamp(tonumber(value) or FastAttack.Range, 10, 300)
+    if FastAttack.Enabled then
+        local controller = getActiveController()
+        if controller then
+            setField(controller, "hitboxMagnitude", FastAttack.Range)
+        end
+    end
+end
+
+function FastAttack.SetRemoveAnimation(enabled)
+    FastAttack.RemoveAnimation = enabled == true
+end
+
+return FastAttack
+ end,
+    [11] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(11)local Loop = {}
 Loop.__index = Loop
 
 function Loop.new(callback, interval)
@@ -1248,14 +1756,17 @@ end
 
 return Loop
  end,
-    [11] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(11)local RunService = game:GetService("RunService")
+    [12] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(12)local RunService = game:GetService("RunService")
 local UserInputService = game:GetService("UserInputService")
+local Workspace = game:GetService("Workspace")
 
 local Character = require(script.Parent.Character)
 local Loop = require(script.Parent.Loop)
 
 local DEFAULT_WALKSPEED = 16
 local DEFAULT_JUMPPOWER = 50
+local FLY_MAX_FORCE = 9e9
+local FLY_GYRO_P = 9e4
 
 local Movement = {
     WalkSpeedEnabled = false,
@@ -1268,82 +1779,157 @@ local Movement = {
     NoclipEnabled = false,
 }
 
--- WalkSpeed
+-- Shared per-frame connection for features that must re-apply every frame.
+local updateConnection = nil
+local updateMovement
 
-local function applyWalkSpeed()
-    if not Movement.WalkSpeedEnabled then
-        return
-    end
-    local humanoid = Character.GetHumanoid()
-    if humanoid then
-        humanoid.WalkSpeed = Movement.WalkSpeed
+local function refreshUpdateConnection()
+    local shouldRun = Movement.WalkSpeedEnabled or Movement.JumpPowerEnabled or Movement.FlyEnabled
+    if shouldRun then
+        if not updateConnection then
+            updateConnection = RunService.RenderStepped:Connect(function(dt)
+                updateMovement(dt)
+            end)
+        end
+    elseif updateConnection then
+        updateConnection:Disconnect()
+        updateConnection = nil
     end
 end
 
-local walkSpeedLoop = Loop.new(applyWalkSpeed, 0.25)
+-- Character / humanoid property binding
+
+local boundHumanoid = nil
+local walkSpeedSignal = nil
+local jumpPowerSignal = nil
+local useJumpPowerSignal = nil
+
+local function disconnectHumanoidSignals()
+    if walkSpeedSignal then
+        pcall(function()
+            walkSpeedSignal:Disconnect()
+        end)
+        walkSpeedSignal = nil
+    end
+    if jumpPowerSignal then
+        pcall(function()
+            jumpPowerSignal:Disconnect()
+        end)
+        jumpPowerSignal = nil
+    end
+    if useJumpPowerSignal then
+        pcall(function()
+            useJumpPowerSignal:Disconnect()
+        end)
+        useJumpPowerSignal = nil
+    end
+end
+
+local function applyWalkSpeed(humanoid)
+    if not humanoid or not Movement.WalkSpeedEnabled then
+        return
+    end
+    local target = tonumber(Movement.WalkSpeed) or DEFAULT_WALKSPEED
+    if humanoid.WalkSpeed ~= target then
+        humanoid.WalkSpeed = target
+    end
+end
+
+local function applyJumpPower(humanoid)
+    if not humanoid or not Movement.JumpPowerEnabled then
+        return
+    end
+    local target = tonumber(Movement.JumpPower) or DEFAULT_JUMPPOWER
+    if humanoid.UseJumpPower ~= true then
+        humanoid.UseJumpPower = true
+    end
+    if humanoid.JumpPower ~= target then
+        humanoid.JumpPower = target
+    end
+end
+
+local function bindHumanoid(humanoid)
+    if humanoid == boundHumanoid then
+        return
+    end
+
+    disconnectHumanoidSignals()
+    boundHumanoid = humanoid
+    if not humanoid then
+        return
+    end
+
+    pcall(function()
+        walkSpeedSignal = humanoid:GetPropertyChangedSignal("WalkSpeed"):Connect(function()
+            applyWalkSpeed(humanoid)
+        end)
+    end)
+    pcall(function()
+        jumpPowerSignal = humanoid:GetPropertyChangedSignal("JumpPower"):Connect(function()
+            applyJumpPower(humanoid)
+        end)
+    end)
+    pcall(function()
+        useJumpPowerSignal = humanoid:GetPropertyChangedSignal("UseJumpPower"):Connect(function()
+            applyJumpPower(humanoid)
+        end)
+    end)
+end
+
+-- WalkSpeed
 
 function Movement.SetWalkSpeedEnabled(enabled)
+    enabled = enabled == true
     local wasEnabled = Movement.WalkSpeedEnabled
     Movement.WalkSpeedEnabled = enabled
 
-    if enabled then
-        applyWalkSpeed()
-        walkSpeedLoop:Start()
-    else
-        walkSpeedLoop:Stop()
-        if wasEnabled then
-            local humanoid = Character.GetHumanoid()
-            if humanoid then
-                humanoid.WalkSpeed = DEFAULT_WALKSPEED
-            end
-        end
+    local humanoid = Character.GetHumanoid()
+    if humanoid then
+        bindHumanoid(humanoid)
     end
+
+    if enabled then
+        applyWalkSpeed(humanoid)
+    elseif wasEnabled and humanoid then
+        humanoid.WalkSpeed = DEFAULT_WALKSPEED
+    end
+
+    refreshUpdateConnection()
 end
 
 function Movement.SetWalkSpeed(value)
-    Movement.WalkSpeed = value
+    Movement.WalkSpeed = tonumber(value) or Movement.WalkSpeed
     if Movement.WalkSpeedEnabled then
-        applyWalkSpeed()
+        applyWalkSpeed(Character.GetHumanoid())
     end
 end
 
 -- JumpPower
 
-local function applyJumpPower()
-    if not Movement.JumpPowerEnabled then
-        return
-    end
-    local humanoid = Character.GetHumanoid()
-    if humanoid then
-        humanoid.UseJumpPower = true
-        humanoid.JumpPower = Movement.JumpPower
-    end
-end
-
-local jumpPowerLoop = Loop.new(applyJumpPower, 0.25)
-
 function Movement.SetJumpPowerEnabled(enabled)
+    enabled = enabled == true
     local wasEnabled = Movement.JumpPowerEnabled
     Movement.JumpPowerEnabled = enabled
 
-    if enabled then
-        applyJumpPower()
-        jumpPowerLoop:Start()
-    else
-        jumpPowerLoop:Stop()
-        if wasEnabled then
-            local humanoid = Character.GetHumanoid()
-            if humanoid then
-                humanoid.JumpPower = DEFAULT_JUMPPOWER
-            end
-        end
+    local humanoid = Character.GetHumanoid()
+    if humanoid then
+        bindHumanoid(humanoid)
     end
+
+    if enabled then
+        applyJumpPower(humanoid)
+    elseif wasEnabled and humanoid then
+        humanoid.UseJumpPower = true
+        humanoid.JumpPower = DEFAULT_JUMPPOWER
+    end
+
+    refreshUpdateConnection()
 end
 
 function Movement.SetJumpPower(value)
-    Movement.JumpPower = value
+    Movement.JumpPower = tonumber(value) or Movement.JumpPower
     if Movement.JumpPowerEnabled then
-        applyJumpPower()
+        applyJumpPower(Character.GetHumanoid())
     end
 end
 
@@ -1352,9 +1938,9 @@ end
 local infiniteJumpConnection
 
 function Movement.SetInfiniteJumpEnabled(enabled)
-    Movement.InfiniteJumpEnabled = enabled
+    Movement.InfiniteJumpEnabled = enabled == true
 
-    if enabled then
+    if Movement.InfiniteJumpEnabled then
         if not infiniteJumpConnection then
             infiniteJumpConnection = UserInputService.JumpRequest:Connect(function()
                 if not Movement.InfiniteJumpEnabled or not Character.IsAlive() then
@@ -1372,9 +1958,67 @@ function Movement.SetInfiniteJumpEnabled(enabled)
     end
 end
 
--- Fly
+-- Fly (Fly GUI V3 style: BodyVelocity + BodyGyro, camera relative controls)
 
-local flyConnection
+local flyVelocity = nil
+local flyGyro = nil
+local flyRoot = nil
+local flySpeed = 0
+
+local function destroyFlyInstances()
+    if flyVelocity then
+        pcall(function()
+            flyVelocity:Destroy()
+        end)
+        flyVelocity = nil
+    end
+    if flyGyro then
+        pcall(function()
+            flyGyro:Destroy()
+        end)
+        flyGyro = nil
+    end
+    flyRoot = nil
+end
+
+local function ensureFlyInstances(root)
+    if flyRoot == root and flyVelocity and flyGyro then
+        return flyVelocity, flyGyro
+    end
+
+    destroyFlyInstances()
+    if not root then
+        return nil
+    end
+
+    local ok, bodyVelocity, bodyGyro = pcall(function()
+        local velocity = Instance.new("BodyVelocity")
+        velocity.Name = "DefineHubFlyVelocity"
+        velocity.MaxForce = Vector3.new(FLY_MAX_FORCE, FLY_MAX_FORCE, FLY_MAX_FORCE)
+        velocity.Velocity = Vector3.new(0, 0, 0)
+        velocity.Parent = root
+
+        local gyro = Instance.new("BodyGyro")
+        gyro.Name = "DefineHubFlyGyro"
+        gyro.MaxTorque = Vector3.new(FLY_MAX_FORCE, FLY_MAX_FORCE, FLY_MAX_FORCE)
+        gyro.P = FLY_GYRO_P
+        gyro.D = 500
+        gyro.CFrame = root.CFrame
+        gyro.Parent = root
+
+        return velocity, gyro
+    end)
+
+    if ok then
+        flyVelocity = bodyVelocity
+        flyGyro = bodyGyro
+        flyRoot = root
+        return flyVelocity, flyGyro
+    end
+
+    destroyFlyInstances()
+    return nil
+end
 
 local function flyStep(dt)
     if not Movement.FlyEnabled then
@@ -1384,56 +2028,102 @@ local function flyStep(dt)
     local root = Character.GetRoot()
     local humanoid = Character.GetHumanoid()
     if not root or not humanoid or humanoid.Health <= 0 then
+        flySpeed = 0
+        destroyFlyInstances()
         return
     end
 
-    local camera = game:GetService("Workspace").CurrentCamera
+    if humanoid.PlatformStand ~= true then
+        humanoid.PlatformStand = true
+    end
+
+    local camera = Workspace.CurrentCamera
     if not camera then
         return
     end
 
-    local direction = Vector3.new(0, 0, 0)
-    if UserInputService:IsKeyDown(Enum.KeyCode.W) then
-        direction += camera.CFrame.LookVector
-    end
-    if UserInputService:IsKeyDown(Enum.KeyCode.S) then
-        direction -= camera.CFrame.LookVector
-    end
-    if UserInputService:IsKeyDown(Enum.KeyCode.D) then
-        direction += camera.CFrame.RightVector
-    end
-    if UserInputService:IsKeyDown(Enum.KeyCode.A) then
-        direction -= camera.CFrame.RightVector
-    end
-    if UserInputService:IsKeyDown(Enum.KeyCode.Space) then
-        direction += Vector3.new(0, 1, 0)
-    end
-    if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then
-        direction -= Vector3.new(0, 1, 0)
+    local bodyVelocity, bodyGyro = ensureFlyInstances(root)
+    if not bodyVelocity or not bodyGyro then
+        return
     end
 
-    if direction.Magnitude > 0 then
-        root.CFrame = root.CFrame + direction.Unit * (Movement.FlySpeed * dt)
+    local forward = 0
+    if UserInputService:IsKeyDown(Enum.KeyCode.W) then
+        forward += 1
     end
+    if UserInputService:IsKeyDown(Enum.KeyCode.S) then
+        forward -= 1
+    end
+
+    local strafe = 0
+    if UserInputService:IsKeyDown(Enum.KeyCode.D) then
+        strafe += 1
+    end
+    if UserInputService:IsKeyDown(Enum.KeyCode.A) then
+        strafe -= 1
+    end
+
+    local vertical = 0
+    if UserInputService:IsKeyDown(Enum.KeyCode.Space) then
+        vertical += 1
+    end
+    if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then
+        vertical -= 1
+    end
+
+    local camCF = camera.CFrame
+    local direction = (camCF.LookVector * forward)
+        + (camCF.RightVector * strafe)
+        + (Vector3.new(0, vertical, 0))
+    local isMoving = direction.Magnitude > 0.0001
+    if isMoving then
+        direction = direction.Unit
+    end
+
+    local maxSpeed = math.max(tonumber(Movement.FlySpeed) or 60, 1)
+    local step = 1
+    if type(dt) == "number" and dt > 0 then
+        step = math.clamp(dt * 60, 0, 4)
+    end
+
+    if isMoving then
+        flySpeed = math.clamp(flySpeed + (0.5 + flySpeed / maxSpeed) * step, 0, maxSpeed)
+    else
+        flySpeed = math.clamp(flySpeed - step, 0, maxSpeed)
+    end
+
+    local velocity = Vector3.new(0, 0, 0)
+    if isMoving and flySpeed > 0 then
+        velocity = direction * flySpeed
+    end
+
+    bodyVelocity.MaxForce = Vector3.new(FLY_MAX_FORCE, FLY_MAX_FORCE, FLY_MAX_FORCE)
+    bodyVelocity.Velocity = velocity
+    bodyGyro.MaxTorque = Vector3.new(FLY_MAX_FORCE, FLY_MAX_FORCE, FLY_MAX_FORCE)
+    bodyGyro.P = FLY_GYRO_P
+    bodyGyro.CFrame = camCF
+        * CFrame.Angles(-math.rad(forward * 50 * (flySpeed / maxSpeed)), 0, 0)
 end
 
 function Movement.SetFlyEnabled(enabled)
+    enabled = enabled == true
     local wasEnabled = Movement.FlyEnabled
     Movement.FlyEnabled = enabled
 
     if enabled then
+        flySpeed = 0
         local humanoid = Character.GetHumanoid()
         if humanoid then
             humanoid.PlatformStand = true
         end
-        if not flyConnection then
-            flyConnection = RunService.RenderStepped:Connect(flyStep)
+        local root = Character.GetRoot()
+        if root then
+            ensureFlyInstances(root)
         end
+        refreshUpdateConnection()
     else
-        if flyConnection then
-            flyConnection:Disconnect()
-            flyConnection = nil
-        end
+        flySpeed = 0
+        destroyFlyInstances()
         if wasEnabled then
             local humanoid = Character.GetHumanoid()
             if humanoid then
@@ -1441,14 +2131,20 @@ function Movement.SetFlyEnabled(enabled)
             end
             local root = Character.GetRoot()
             if root then
-                root.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+                pcall(function()
+                    root.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+                end)
+                pcall(function()
+                    root.Velocity = Vector3.new(0, 0, 0)
+                end)
             end
         end
+        refreshUpdateConnection()
     end
 end
 
 function Movement.SetFlySpeed(value)
-    Movement.FlySpeed = value
+    Movement.FlySpeed = tonumber(value) or Movement.FlySpeed
 end
 
 -- Noclip
@@ -1474,7 +2170,9 @@ end
 local function restoreNoclip()
     for part in pairs(noclipParts) do
         if part and part.Parent then
-            part.CanCollide = true
+            pcall(function()
+                part.CanCollide = true
+            end)
         end
     end
     table.clear(noclipParts)
@@ -1484,9 +2182,9 @@ local noclipLoop = Loop.new(applyNoclip, 0.1)
 
 function Movement.SetNoclipEnabled(enabled)
     local wasEnabled = Movement.NoclipEnabled
-    Movement.NoclipEnabled = enabled
+    Movement.NoclipEnabled = enabled == true
 
-    if enabled then
+    if Movement.NoclipEnabled then
         applyNoclip()
         noclipLoop:Start()
     else
@@ -1497,19 +2195,54 @@ function Movement.SetNoclipEnabled(enabled)
     end
 end
 
--- Re-apply states that are not handled by loops after respawn
-Character.OnAdded(function(char)
+-- Per-frame enforcement (keeps Roblox / Blox Fruits from overwriting values)
+
+function updateMovement(dt)
+    local humanoid = Character.GetHumanoid()
+    if humanoid then
+        bindHumanoid(humanoid)
+        if Movement.WalkSpeedEnabled then
+            applyWalkSpeed(humanoid)
+        end
+        if Movement.JumpPowerEnabled then
+            applyJumpPower(humanoid)
+        end
+    else
+        bindHumanoid(nil)
+    end
+
     if Movement.FlyEnabled then
-        local humanoid = char:FindFirstChildOfClass("Humanoid")
+        flyStep(dt)
+    end
+end
+
+-- Re-apply states on respawn; the frame hook also verifies the new humanoid.
+Character.OnAdded(function(char)
+    local humanoid = char and char:FindFirstChildOfClass("Humanoid")
+    if humanoid then
+        bindHumanoid(humanoid)
+        if Movement.WalkSpeedEnabled then
+            applyWalkSpeed(humanoid)
+        end
+        if Movement.JumpPowerEnabled then
+            applyJumpPower(humanoid)
+        end
+    end
+    if Movement.FlyEnabled and char then
         if humanoid then
             humanoid.PlatformStand = true
+        end
+        flySpeed = 0
+        local root = char:FindFirstChild("HumanoidRootPart")
+        if root then
+            ensureFlyInstances(root)
         end
     end
 end)
 
 return Movement
  end,
-    [12] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(12)local Lighting = game:GetService("Lighting")
+    [13] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(13)local Lighting = game:GetService("Lighting")
 local RunService = game:GetService("RunService")
 local LocalPlayer = game:GetService("Players").LocalPlayer
 local UserInputService = game:GetService("UserInputService")
@@ -1715,7 +2448,7 @@ end
 
 return Library
  end,
-    [13] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(13)local Acrylic = {
+    [14] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(14)local Acrylic = {
 	AcrylicBlur = require(script.AcrylicBlur),
 	CreateAcrylic = require(script.CreateAcrylic),
 	AcrylicPaint = require(script.AcrylicPaint),
@@ -1767,7 +2500,7 @@ end
 
 return Acrylic
  end,
-    [14] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(14)local Creator = require(script.Parent.Parent.Creator)
+    [15] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(15)local Creator = require(script.Parent.Parent.Creator)
 local createAcrylic = require(script.Parent.CreateAcrylic)
 local viewportPointToWorld, getOffset = unpack(require(script.Parent.Utils))
 
@@ -1885,7 +2618,7 @@ return function(distance)
 	return Blur
 end
  end,
-    [15] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(15)local Creator = require(script.Parent.Parent.Creator)
+    [16] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(16)local Creator = require(script.Parent.Parent.Creator)
 local AcrylicBlur = require(script.Parent.AcrylicBlur)
 
 local New = Creator.New
@@ -2005,7 +2738,7 @@ return function(props)
 	return AcrylicPaint
 end
  end,
-    [16] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(16)local Root = script.Parent.Parent
+    [17] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(17)local Root = script.Parent.Parent
 local Creator = require(Root.Creator)
 
 local function createAcrylic()
@@ -2031,7 +2764,7 @@ end
 
 return createAcrylic
  end,
-    [17] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(17)local function map(value, inMin, inMax, outMin, outMax)
+    [18] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(18)local function map(value, inMin, inMax, outMin, outMax)
 	return (value - inMin) * (outMax - outMin) / (inMax - inMin) + outMin
 end
 
@@ -2047,14 +2780,14 @@ end
 
 return { viewportPointToWorld, getOffset }
  end,
-    [19] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(19)return {
+    [20] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(20)return {
 	Close = "rbxassetid://9886659671",
 	Min = "rbxassetid://9886659276",
 	Max = "rbxassetid://9886659406",
 	Restore = "rbxassetid://9886659001",
 }
  end,
-    [20] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(20)local Root = script.Parent.Parent
+    [21] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(21)local Root = script.Parent.Parent
 local Flipper = require(Root.Packages.Flipper)
 local Creator = require(Root.Creator)
 local New = Creator.New
@@ -2131,7 +2864,7 @@ return function(Theme, Parent, DialogCheck)
 	return Button
 end
  end,
-    [21] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(21)local UserInputService = game:GetService("UserInputService")
+    [22] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(22)local UserInputService = game:GetService("UserInputService")
 local Mouse = game:GetService("Players").LocalPlayer:GetMouse()
 local Camera = game:GetService("Workspace").CurrentCamera
 
@@ -2300,7 +3033,7 @@ end
 
 return Dialog
  end,
-    [22] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(22)local Root = script.Parent.Parent
+    [23] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(23)local Root = script.Parent.Parent
 local Flipper = require(Root.Packages.Flipper)
 local Creator = require(Root.Creator)
 local New = Creator.New
@@ -2438,7 +3171,7 @@ return function(Title, Desc, Parent, Hover)
 	return Element
 end
  end,
-    [23] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(23)local Root = script.Parent.Parent
+    [24] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(24)local Root = script.Parent.Parent
 local Flipper = require(Root.Packages.Flipper)
 local Creator = require(Root.Creator)
 local Acrylic = require(Root.Acrylic)
@@ -2641,7 +3374,7 @@ end
 
 return Notification
  end,
-    [24] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(24)local Root = script.Parent.Parent
+    [25] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(25)local Root = script.Parent.Parent
 local Creator = require(Root.Creator)
 
 local New = Creator.New
@@ -2691,7 +3424,7 @@ return function(Title, Parent)
 	return Section
 end
  end,
-    [25] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(25)local Root = script.Parent.Parent
+    [26] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(26)local Root = script.Parent.Parent
 local Flipper = require(Root.Packages.Flipper)
 local Creator = require(Root.Creator)
 
@@ -2892,7 +3625,7 @@ end
 
 return TabModule
  end,
-    [26] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(26)local TextService = game:GetService("TextService")
+    [27] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(27)local TextService = game:GetService("TextService")
 local Root = script.Parent.Parent
 local Flipper = require(Root.Packages.Flipper)
 local Creator = require(Root.Creator)
@@ -3013,7 +3746,7 @@ return function(Parent, Acrylic)
 	return Textbox
 end
  end,
-    [27] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(27)local Root = script.Parent.Parent
+    [28] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(28)local Root = script.Parent.Parent
 local Assets = require(script.Parent.Assets)
 local Creator = require(Root.Creator)
 local Flipper = require(Root.Packages.Flipper)
@@ -3171,7 +3904,7 @@ return function(Config)
 	return TitleBar
 end
  end,
-    [28] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(28)-- i will rewrite this someday
+    [29] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(29)-- i will rewrite this someday
 local UserInputService = game:GetService("UserInputService")
 local Mouse = game:GetService("Players").LocalPlayer:GetMouse()
 local Camera = game:GetService("Workspace").CurrentCamera
@@ -3568,7 +4301,7 @@ return function(Config)
 	return Window
 end
  end,
-    [29] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(29)local Root = script.Parent
+    [30] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(30)local Root = script.Parent
 local Themes = require(Root.Themes)
 local Flipper = require(Root.Packages.Flipper)
 
@@ -3744,7 +4477,7 @@ end
 
 return Creator
  end,
-    [30] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(30)local Elements = {}
+    [31] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(31)local Elements = {}
 
 for _, Theme in next, script:GetChildren() do
 	table.insert(Elements, require(Theme))
@@ -3752,7 +4485,7 @@ end
 
 return Elements
  end,
-    [31] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(31)local Root = script.Parent.Parent
+    [32] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(32)local Root = script.Parent.Parent
 local Creator = require(Root.Creator)
 
 local New = Creator.New
@@ -3789,7 +4522,7 @@ end
 
 return Element
  end,
-    [32] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(32)local UserInputService = game:GetService("UserInputService")
+    [33] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(33)local UserInputService = game:GetService("UserInputService")
 local TouchInputService = game:GetService("TouchInputService")
 local RunService = game:GetService("RunService")
 local Players = game:GetService("Players")
@@ -4302,7 +5035,7 @@ end
 
 return Element
  end,
-    [33] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(33)local TweenService = game:GetService("TweenService")
+    [34] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(34)local TweenService = game:GetService("TweenService")
 local UserInputService = game:GetService("UserInputService")
 local Mouse = game:GetService("Players").LocalPlayer:GetMouse()
 local Camera = game:GetService("Workspace").CurrentCamera
@@ -4799,7 +5532,7 @@ end
 
 return Element
  end,
-    [34] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(34)local Root = script.Parent.Parent
+    [35] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(35)local Root = script.Parent.Parent
 local Creator = require(Root.Creator)
 
 local New = Creator.New
@@ -4884,7 +5617,7 @@ end
 
 return Element
  end,
-    [35] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(35)local UserInputService = game:GetService("UserInputService")
+    [36] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(36)local UserInputService = game:GetService("UserInputService")
 
 local Root = script.Parent.Parent
 local Creator = require(Root.Creator)
@@ -5090,7 +5823,7 @@ end
 
 return Element
  end,
-    [36] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(36)local Root = script.Parent.Parent
+    [37] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(37)local Root = script.Parent.Parent
 local Components = Root.Components
 local Flipper = require(Root.Packages.Flipper)
 local Creator = require(Root.Creator)
@@ -5112,7 +5845,7 @@ end
 
 return Paragraph
  end,
-    [37] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(37)local UserInputService = game:GetService("UserInputService")
+    [38] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(38)local UserInputService = game:GetService("UserInputService")
 local Root = script.Parent.Parent
 local Creator = require(Root.Creator)
 
@@ -5274,7 +6007,7 @@ end
 
 return Element
  end,
-    [38] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(38)local TweenService = game:GetService("TweenService")
+    [39] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(39)local TweenService = game:GetService("TweenService")
 local Root = script.Parent.Parent
 local Creator = require(Root.Creator)
 
@@ -5380,7 +6113,7 @@ end
 
 return Element
  end,
-    [39] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(39)-- This file was @generated by Tarmac. It is not intended for manual editing.
+    [40] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(40)-- This file was @generated by Tarmac. It is not intended for manual editing.
 return {
 	assets = {
 		["lucide-accessibility"] = "rbxassetid://10709751939",
@@ -6204,7 +6937,7 @@ return {
 	},
 }
  end,
-    [41] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(41)local Flipper = {
+    [42] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(42)local Flipper = {
 	SingleMotor = require(script.SingleMotor),
 	GroupMotor = require(script.GroupMotor),
 
@@ -6217,7 +6950,7 @@ return {
 
 return Flipper
  end,
-    [42] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(42)local RunService = game:GetService("RunService")
+    [43] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(43)local RunService = game:GetService("RunService")
 
 local Signal = require(script.Parent.Signal)
 
@@ -6273,7 +7006,7 @@ end
 
 return BaseMotor
  end,
-    [43] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(43)return function()
+    [44] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(44)return function()
 	local RunService = game:GetService("RunService")
 
 	local BaseMotor = require(script.Parent.BaseMotor)
@@ -6313,7 +7046,7 @@ return BaseMotor
 	end)
 end
  end,
-    [44] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(44)local BaseMotor = require(script.Parent.BaseMotor)
+    [45] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(45)local BaseMotor = require(script.Parent.BaseMotor)
 local SingleMotor = require(script.Parent.SingleMotor)
 
 local isMotor = require(script.Parent.isMotor)
@@ -6424,7 +7157,7 @@ end
 
 return GroupMotor
  end,
-    [45] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(45)return function()
+    [46] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(46)return function()
 	local GroupMotor = require(script.Parent.GroupMotor)
 
 	local Instant = require(script.Parent.Instant)
@@ -6508,7 +7241,7 @@ return GroupMotor
 	end)
 end
  end,
-    [46] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(46)local Instant = {}
+    [47] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(47)local Instant = {}
 Instant.__index = Instant
 
 function Instant.new(targetValue)
@@ -6526,7 +7259,7 @@ end
 
 return Instant
  end,
-    [47] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(47)return function()
+    [48] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(48)return function()
 	local Instant = require(script.Parent.Instant)
 
 	it("should return a completed state with the provided value", function()
@@ -6537,7 +7270,7 @@ return Instant
 	end)
 end
  end,
-    [48] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(48)local Linear = {}
+    [49] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(49)local Linear = {}
 Linear.__index = Linear
 
 function Linear.new(targetValue, options)
@@ -6574,7 +7307,7 @@ end
 
 return Linear
  end,
-    [49] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(49)return function()
+    [50] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(50)return function()
 	local SingleMotor = require(script.Parent.SingleMotor)
 	local Linear = require(script.Parent.Linear)
 
@@ -6632,7 +7365,7 @@ return Linear
 	end)
 end
  end,
-    [50] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(50)local Connection = {}
+    [51] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(51)local Connection = {}
 Connection.__index = Connection
 
 function Connection.new(signal, handler)
@@ -6691,7 +7424,7 @@ end
 
 return Signal
  end,
-    [51] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(51)return function()
+    [52] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(52)return function()
 	local Signal = require(script.Parent.Signal)
 
 	it("should invoke all connections, instantly", function()
@@ -6741,7 +7474,7 @@ return Signal
 	end)
 end
  end,
-    [52] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(52)local BaseMotor = require(script.Parent.BaseMotor)
+    [53] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(53)local BaseMotor = require(script.Parent.BaseMotor)
 
 local SingleMotor = setmetatable({}, BaseMotor)
 SingleMotor.__index = SingleMotor
@@ -6809,7 +7542,7 @@ end
 
 return SingleMotor
  end,
-    [53] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(53)return function()
+    [54] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(54)return function()
 	local SingleMotor = require(script.Parent.SingleMotor)
 	local Instant = require(script.Parent.Instant)
 
@@ -6855,7 +7588,7 @@ return SingleMotor
 	end)
 end
  end,
-    [54] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(54)local VELOCITY_THRESHOLD = 0.001
+    [55] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(55)local VELOCITY_THRESHOLD = 0.001
 local POSITION_THRESHOLD = 0.001
 
 local EPS = 0.0001
@@ -6963,7 +7696,7 @@ end
 
 return Spring
  end,
-    [55] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(55)return function()
+    [56] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(56)return function()
 	local SingleMotor = require(script.Parent.SingleMotor)
 	local Spring = require(script.Parent.Spring)
 
@@ -6999,7 +7732,7 @@ return Spring
 	end)
 end
  end,
-    [56] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(56)local function isMotor(value)
+    [57] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(57)local function isMotor(value)
 	local motorType = tostring(value):match("^Motor%((.+)%)$")
 
 	if motorType then
@@ -7011,7 +7744,7 @@ end
 
 return isMotor
  end,
-    [57] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(57)return function()
+    [58] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(58)return function()
 	local isMotor = require(script.Parent.isMotor)
 
 	local SingleMotor = require(script.Parent.SingleMotor)
@@ -7038,7 +7771,7 @@ return isMotor
 	end)
 end
  end,
-    [58] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(58)local Themes = {
+    [59] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(59)local Themes = {
 	Names = {
 		"Dark",
 		"Darker",
@@ -7056,7 +7789,7 @@ end
 
 return Themes
  end,
-    [59] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(59)return {
+    [60] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(60)return {
 	Name = "Amethyst",
 	Accent = Color3.fromRGB(97, 62, 167),
 
@@ -7104,7 +7837,7 @@ return Themes
 	HoverChange = 0.04,
 }
  end,
-    [60] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(60)return {
+    [61] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(61)return {
 	Name = "Aqua",
 	Accent = Color3.fromRGB(60, 165, 165),
 
@@ -7152,7 +7885,7 @@ return Themes
 	HoverChange = 0.04,
 }
  end,
-    [61] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(61)return {
+    [62] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(62)return {
 	Name = "Dark",
 	Accent = Color3.fromRGB(96, 205, 255),
 
@@ -7200,7 +7933,7 @@ return Themes
 	HoverChange = 0.07,
 }
  end,
-    [62] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(62)return {
+    [63] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(63)return {
 	Name = "Darker",
 	Accent = Color3.fromRGB(72, 138, 182),
 
@@ -7231,7 +7964,7 @@ return Themes
 	DialogInputLine = Color3.fromRGB(120, 120, 120),
 }
  end,
-    [63] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(63)return {
+    [64] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(64)return {
 	Name = "Light",
 	Accent = Color3.fromRGB(0, 103, 192),
 
@@ -7279,7 +8012,7 @@ return Themes
 	HoverChange = 0.16,
 }
  end,
-    [64] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(64)return {
+    [65] = function()local maui,script,require,getfenv,setfenv=ImportGlobals(65)return {
 	Name = "Rose",
 	Accent = Color3.fromRGB(180, 55, 90),
 
